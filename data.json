@@ -4,7 +4,7 @@
   "html_head": "<meta name=\"google-site-verification\" content=\"TAeM3trXneMCEiGv4fHz6YiLZurYgZuxvebCfzuY9O8\" />\n<link rel=\"alternate\" href=\"https://lilabet-casino.nl/\" hreflang=\"x-default\">\n  <link rel=\"alternate\" href=\"https://lilabet-casino.nl/\" hreflang=\"nl\">\n  <link rel=\"alternate\" href=\"https://lilabet-casino.nl/nl/\" hreflang=\"nl-NL\">\n\n",
   "template": "tupchiy",
   "language_code": "nl",
-  "allow_indexing": false,
+  "allow_indexing": true,
   "redirect_404s_to_homepage": true,
   "use_www_version": false,
   "breadcrumbs": false,
@@ -354,8 +354,8 @@
     }
   ],
   "url": "lilabet-casino.nl",
-  "_generated_at": "2026-12-11T14:50:51.414Z",
+  "_generated_at": "2026-12-11T14:55:13.126Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-12-11T14:50:52.127Z",
-  "_deploy_trigger": "yzwnj"
+  "_last_deploy": "2026-12-11T14:55:13.924Z",
+  "_deploy_trigger": "fvfu2"
 }
